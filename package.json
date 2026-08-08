@@ -1,0 +1,16 @@
+{
+  "name": "hookforge",
+  "version": "1.0.0",
+  "description": "HookForge - Smart YouTube Title & Description Generator with scoring and rewrite tools. 100% local, no external APIs.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
